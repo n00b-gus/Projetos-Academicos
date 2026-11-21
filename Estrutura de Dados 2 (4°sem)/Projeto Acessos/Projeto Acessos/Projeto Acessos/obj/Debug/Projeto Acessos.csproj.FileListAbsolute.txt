@@ -1,0 +1,7 @@
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\obj\Debug\Projeto Acessos.csproj.AssemblyReference.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\obj\Debug\Projeto Acessos.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\bin\Debug\Projeto Acessos.exe.config
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\bin\Debug\Projeto Acessos.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\bin\Debug\Projeto Acessos.pdb
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\obj\Debug\Projeto Acessos.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Acessos\Projeto Acessos\Projeto Acessos\obj\Debug\Projeto Acessos.pdb
