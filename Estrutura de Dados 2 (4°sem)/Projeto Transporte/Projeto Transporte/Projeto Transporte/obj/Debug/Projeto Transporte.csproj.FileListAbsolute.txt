@@ -1,0 +1,7 @@
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\obj\Debug\Projeto Transporte.csproj.AssemblyReference.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\obj\Debug\Projeto Transporte.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\bin\Debug\Projeto Transporte.exe.config
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\bin\Debug\Projeto Transporte.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\bin\Debug\Projeto Transporte.pdb
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\obj\Debug\Projeto Transporte.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Transporte\Projeto Transporte\Projeto Transporte\obj\Debug\Projeto Transporte.pdb
